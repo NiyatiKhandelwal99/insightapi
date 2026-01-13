@@ -7,7 +7,7 @@ settings = get_settings()
 
 app = FastAPI(
     title=settings.app_name,
-    description="AI-powered OpenAPI/Swagger documentation assistant",
+    description="InsightAPI - AI-powered OpenAPI/Swagger documentation assistant",
     version="1.0.0"
 )
 

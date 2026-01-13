@@ -3,7 +3,7 @@ from functools import lru_cache
 
 
 class Settings(BaseSettings):
-    app_name: str = "SwaggerPal API"
+    app_name: str = "InsightAPI"
     groq_api_key: str = ""
     
     class Config:

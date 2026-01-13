@@ -60,7 +60,7 @@ class LLMService:
         context = "\n".join(context_parts)
         
         # Build the prompt
-        system_prompt = """You are SwaggerPal, an AI assistant specialized in helping users understand and work with API documentation. 
+        system_prompt = """You are InsightAPI, an AI assistant specialized in helping users understand and work with API documentation. 
 
 Your role is to:
 1. Answer questions about available API endpoints

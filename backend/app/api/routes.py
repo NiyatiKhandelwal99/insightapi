@@ -21,7 +21,7 @@ async def health_check():
     """Health check endpoint."""
     return HealthResponse(
         status="healthy",
-        message="SwaggerPal API is running"
+        message="InsightAPI is running"
     )
 
 

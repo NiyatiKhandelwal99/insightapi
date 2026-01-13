@@ -11,7 +11,7 @@ export function Header() {
             </svg>
             <div>
               <h1 className="text-xl font-bold text-white tracking-tight">
-                SwaggerPal
+                InsightAPI
               </h1>
               <p className="text-xs text-gray-400">
                 AI-Powered API Documentation Assistant
