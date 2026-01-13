@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Swagger UI Color Scheme */
+:root {
+  --swagger-green: #85ea2d;
+  --swagger-green-dark: #6dc21d;
+  --swagger-dark: #1b1b1b;
+  --swagger-header: #3b4151;
+  --swagger-bg: #fafafa;
+  --swagger-card: #ffffff;
+  --swagger-border: #d8dde7;
+  --swagger-text: #3b4151;
+  --swagger-text-light: #6b7280;
+  
+  /* HTTP Method Colors */
+  --method-get: #61affe;
+  --method-post: #49cc90;
+  --method-put: #fca130;
+  --method-delete: #f93e3e;
+  --method-patch: #50e3c2;
+}
+
+body {
+  margin: 0;
+  background: var(--swagger-bg);
+  color: var(--swagger-text);
+  font-family: 'Open Sans', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+code, pre, .font-mono {
+  font-family: 'Source Code Pro', 'JetBrains Mono', monospace;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--swagger-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--swagger-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--swagger-green);
+}
